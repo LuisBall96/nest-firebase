@@ -1,0 +1,10 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Query {
+  hello: String!
+  random_number: Float!
+  getRandomNumberTo(to: Int!): Int!
+  aws_buckets: [String!]!
+}

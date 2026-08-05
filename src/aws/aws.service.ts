@@ -18,6 +18,10 @@ export class AwsService {
 
   async listBucketNames(): Promise<string[]> {
     const result = await this.s3.send(new ListBucketsCommand({}));
+
+    console.log('hola');
+
+
     return (result.Buckets ?? [])
       .map((bucket) => bucket.Name)
       .filter((name): name is string => name !== undefined);
